@@ -32,4 +32,5 @@ export const logos = {
   deep2drive: { src: "/logos/deep2drive.png", width: 364, height: 64 },
   smartFactory: { src: "/logos/3dsmartfactory.png", width: 142, height: 160 },
   innovds: { src: "/logos/innovds.png", width: 260, height: 64 },
+  freelance: { src: "/logos/freelance.svg", width: 1160, height: 730 },
 } satisfies Record<string, LogoInfo>;
