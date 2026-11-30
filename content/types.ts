@@ -10,7 +10,7 @@ export const isLang = (value: string): value is Lang => (LANGS as string[]).incl
 
 export type Project = {
   slug: string;
-  kind: "codito" | "direct";
+  kind: "agency" | "direct";
   title: T;
   sector: T;
   summary: T;

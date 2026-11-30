@@ -87,7 +87,7 @@ export default async function CaseStudy({ params }: { params: Params }) {
           {tr(ui.backHome, lang)}
         </Link>
         <p className="mt-8 flex flex-wrap items-center gap-2 text-sm text-muted">
-          <span>{tr(project.kind === "codito" ? ui.withCodito : ui.directClient, lang)}</span>
+          <span>{tr(project.kind === "agency" ? ui.freelance : ui.directClient, lang)}</span>
           <span className="rounded-full bg-accent-wash px-2.5 py-0.5 font-semibold text-accent-ink">{tr(project.sector, lang)}</span>
         </p>
         <h1 className="mt-3 max-w-4xl font-display text-[clamp(2rem,5vw,3.5rem)] font-extrabold leading-[1.02] tracking-[-0.03em]">

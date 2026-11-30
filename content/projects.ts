@@ -1,10 +1,10 @@
 import type { Project } from "./types";
 
-// Codito Ergo Sum clients are anonymized by sector: no client, product or person names here.
+// Agency clients are anonymized by sector: no agency, client, product or person names here.
 export const projects: Project[] = [
   {
     slug: "parenting-ai-orientation",
-    kind: "codito",
+    kind: "agency",
     title: {
       en: "AI orientation agent & RAG expert for a parenting-wellbeing platform",
       fr: "Agent d'orientation IA & expert RAG pour une plateforme de bien-être parental",
@@ -78,7 +78,7 @@ export const projects: Project[] = [
   },
   {
     slug: "technical-spec-generator",
-    kind: "codito",
+    kind: "agency",
     title: {
       en: "AI assistant & technical-spec generator (30+ pages) for landscape and civil engineers",
       fr: "Assistant IA & générateur de CCTP (30 pages et plus) pour paysagistes et ingénieurs VRD",
@@ -156,7 +156,7 @@ export const projects: Project[] = [
   },
   {
     slug: "b2b-prospecting-agent",
-    kind: "codito",
+    kind: "agency",
     title: {
       en: "Agentic B2B prospecting engine for an engineering firm",
       fr: "Moteur de prospection B2B agentique pour un bureau d'ingénierie",
@@ -241,7 +241,7 @@ export const projects: Project[] = [
   },
   {
     slug: "payment-reminder-agent",
-    kind: "codito",
+    kind: "agency",
     title: {
       en: "Automated payment-reminder agent for a construction group",
       fr: "Agent de relance automatisée des impayés pour un groupe du BTP",
@@ -319,7 +319,7 @@ export const projects: Project[] = [
   },
   {
     slug: "news-to-avatar-video",
-    kind: "codito",
+    kind: "agency",
     title: {
       en: "News-to-avatar-video pipeline for a solar energy company",
       fr: "Pipeline de veille vers vidéo avatar pour une entreprise du solaire",

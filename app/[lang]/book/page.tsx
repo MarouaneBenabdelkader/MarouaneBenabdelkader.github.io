@@ -6,7 +6,6 @@ import { projects } from "@/content/projects";
 import { profile } from "@/content/profile";
 import { ui } from "@/content/ui";
 import { book, chapters, journey } from "@/content/book";
-import { logos } from "@/components/Logo";
 import { BookExperience, type BookProps } from "@/components/book/BookExperience";
 import { pageMeta } from "@/lib/seo";
 
@@ -32,7 +31,7 @@ export default async function BookPage({ params }: { params: Promise<{ lang: str
       how: ch.how.map((line) => tr(line, lang)),
       result: tr(ch.result, lang),
       stack: p.stack,
-      credit: p.kind === "codito" ? tr(ui.coditoTitle, lang) : tr(book.directClient, lang),
+      credit: p.kind === "agency" ? tr(ui.freelance, lang) : tr(book.directClient, lang),
       // One illustration per theme: glowing lines on dark paper, ink on light paper.
       image: { dark: `/book/dark/${p.slug}.jpg`, light: `/book/light/${p.slug}.jpg` },
     };
@@ -62,7 +61,7 @@ export default async function BookPage({ params }: { params: Promise<{ lang: str
   };
   // Freelance began in 2025 alongside Deep2Drive and before Amadeus, so it sits between them.
   const amadeus = jobs.findIndex((j) => j.company === "Amadeus");
-  const stops = [...jobs.slice(0, amadeus), extra("freelance", logos.codito.src), ...jobs.slice(amadeus), extra("next")];
+  const stops = [...jobs.slice(0, amadeus), extra("freelance"), ...jobs.slice(amadeus), extra("next")];
 
   const props: BookProps = {
     stops,

@@ -4,7 +4,6 @@ import { projects } from "@/content/projects";
 import { diagrams } from "@/content/diagrams";
 import { ui } from "@/content/ui";
 import { Chips, Section } from "./Section";
-import { Logo, logos } from "./Logo";
 
 /** One-line preview of the architecture: the first stage of each step, joined by chevrons. */
 function MiniFlow({ slug, lang }: { slug: string; lang: Lang }) {
@@ -60,35 +59,14 @@ function ProjectRow({ project, lang, index }: { project: Project; lang: Lang; in
 }
 
 export function Work({ lang }: { lang: Lang }) {
-  const codito = projects.filter((p) => p.kind === "codito");
-  const direct = projects.filter((p) => p.kind === "direct");
   return (
     <Section id="work" title={tr(ui.workTitle, lang)} aside={tr(ui.workEyebrow, lang)}>
       <p data-reveal className="max-w-2xl text-lg leading-relaxed">{tr(ui.workIntro, lang)}</p>
-
-      <div className="mt-12">
-        <div data-reveal className="flex items-start gap-4">
-          <Logo logo={logos.codito} label="Codito Ergo Sum" height={52} className="text-accent" />
-          <div>
-            <h3 className="font-display text-lg font-bold">{tr(ui.coditoTitle, lang)}</h3>
-            <p className="mt-1 max-w-2xl text-sm leading-relaxed text-muted">{tr(ui.coditoIntro, lang)}</p>
-          </div>
-        </div>
-        <ul className="mt-4">
-          {codito.map((p, i) => (
-            <ProjectRow key={p.slug} project={p} lang={lang} index={i} />
-          ))}
-        </ul>
-      </div>
-
-      <div className="mt-12">
-        <h3 className="font-display text-lg font-bold">{tr(ui.directTitle, lang)}</h3>
-        <ul className="mt-4">
-          {direct.map((p, i) => (
-            <ProjectRow key={p.slug} project={p} lang={lang} index={i} />
-          ))}
-        </ul>
-      </div>
+      <ul className="mt-12">
+        {projects.map((p, i) => (
+          <ProjectRow key={p.slug} project={p} lang={lang} index={i} />
+        ))}
+      </ul>
     </Section>
   );
 }

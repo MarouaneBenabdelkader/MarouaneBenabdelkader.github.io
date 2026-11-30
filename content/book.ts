@@ -50,7 +50,7 @@ export const journey = {
   freelance: {
     company: { en: "Freelance", fr: "Freelance" },
     role: { en: "AI agents, RAG assistants and web apps", fr: "Agents IA, assistants RAG et applications web" },
-    type: { en: "With Codito Ergo Sum and direct clients", fr: "Avec Codito Ergo Sum et des clients directs" },
+    type: { en: "With an AI agency and direct clients", fr: "Avec une agence IA et des clients directs" },
     dates: { en: "2025 – present", fr: "2025 – aujourd'hui" },
     lines: [
       {

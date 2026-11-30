@@ -30,7 +30,6 @@ export function Logo({ logo, label, height, className = "" }: { logo: LogoInfo; 
 export const logos = {
   amadeus: { src: "/logos/amadeus.png", width: 480, height: 64 },
   deep2drive: { src: "/logos/deep2drive.png", width: 364, height: 64 },
-  codito: { src: "/logos/codito.png", width: 124, height: 160 },
   smartFactory: { src: "/logos/3dsmartfactory.png", width: 142, height: 160 },
   innovds: { src: "/logos/innovds.png", width: 260, height: 64 },
 } satisfies Record<string, LogoInfo>;
