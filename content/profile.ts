@@ -29,6 +29,10 @@ export const profile = {
       dates: { en: "Sep 2025 – Present", fr: "Sept. 2025 – Aujourd'hui" },
       bullets: [
         {
+          en: "Deploy and industrialise AI coding assistants across engineering teams: Devin (Cognition), GitHub Copilot, Kiro (AWS) and Claude Code (Anthropic), from rollout and integration into developer workflows to adoption at scale.",
+          fr: "Déploiement et industrialisation des assistants de code IA auprès des équipes d'ingénierie : Devin (Cognition), GitHub Copilot, Kiro (AWS) et Claude Code (Anthropic), du déploiement et de l'intégration aux workflows des développeurs jusqu'à l'adoption à grande échelle.",
+        },
+        {
           en: "Design and build agentic AI workflows that transform internal knowledge sources into LLM-ready formats.",
           fr: "Conception de workflows d'IA agentique qui transforment les sources de connaissance internes en formats exploitables par les LLM.",
         },
@@ -122,6 +126,10 @@ export const profile = {
     {
       group: { en: "AI, LLM & NLP", fr: "IA, LLM & NLP" },
       items: ["Agentic AI workflows", "LLMs", "RAG", "Prompt engineering", "LangChain", "Transformers", "spaCy", "NLTK", "Information extraction"],
+    },
+    {
+      group: { en: "AI coding assistants", fr: "Assistants de code IA" },
+      items: ["Devin (Cognition)", "GitHub Copilot", "Kiro (AWS)", "Claude Code (Anthropic)"],
     },
     {
       group: { en: "ML & Computer Vision", fr: "ML & vision par ordinateur" },
