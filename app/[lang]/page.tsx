@@ -13,9 +13,9 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdHtml(personJsonLd(lang))} />
       <Hero lang={lang} />
+      <Experience lang={lang} />
       <Work lang={lang} />
       <BookTeaser lang={lang} />
-      <Experience lang={lang} />
       <SwiftServe lang={lang} />
       <Skills lang={lang} />
       <Education lang={lang} />
