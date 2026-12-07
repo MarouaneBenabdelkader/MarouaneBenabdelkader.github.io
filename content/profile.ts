@@ -29,8 +29,8 @@ export const profile = {
       dates: { en: "Sep 2025 – Present", fr: "Sept. 2025 – Aujourd'hui" },
       bullets: [
         {
-          en: "Deploy and industrialise AI coding assistants across engineering teams: Devin (Cognition), GitHub Copilot, Kiro (AWS) and Claude Code (Anthropic), from rollout and integration into developer workflows to adoption at scale.",
-          fr: "Déploiement et industrialisation des assistants de code IA auprès des équipes d'ingénierie : Devin (Cognition), GitHub Copilot, Kiro (AWS) et Claude Code (Anthropic), du déploiement et de l'intégration aux workflows des développeurs jusqu'à l'adoption à grande échelle.",
+          en: "Manage the setup and deployment of AI coding assistants across the engineering environment, support their users and run product trainings to drive adoption and efficiency, measured by extracting and analysing usage data.",
+          fr: "Gestion de la mise en place et du déploiement des assistants de code IA dans l'environnement d'ingénierie, support aux utilisateurs et formations produit pour accroître l'adoption et l'efficacité, mesurées par l'extraction et l'analyse des données d'usage.",
         },
         {
           en: "Design and build agentic AI workflows that transform internal knowledge sources into LLM-ready formats.",
@@ -41,8 +41,8 @@ export const profile = {
           fr: "Développement d'un agent de support IA pour la communauté développeurs et de workflows d'automatisation et de statistiques GitHub.",
         },
         {
-          en: "Lead automation initiatives and deliver internal trainings on AI tools and best practices.",
-          fr: "Pilotage d'initiatives d'automatisation et formations internes sur les outils IA et les bonnes pratiques.",
+          en: "Lead internal automation initiatives and share best practices for working with AI.",
+          fr: "Pilotage d'initiatives d'automatisation internes et partage des bonnes pratiques de travail avec l'IA.",
         },
       ],
     },
