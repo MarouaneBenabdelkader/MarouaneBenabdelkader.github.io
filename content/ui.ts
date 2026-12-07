@@ -10,8 +10,8 @@ export const ui = {
   seeWork: { en: "See my work", fr: "Voir mes projets" },
   downloadCv: { en: "Download CV", fr: "Télécharger le CV" },
   status: {
-    en: "AI engineer apprentice at Amadeus, open to freelance missions",
-    fr: "Ingénieur IA en alternance chez Amadeus, disponible pour des missions freelance",
+    en: "AI engineer apprentice at Amadeus",
+    fr: "Ingénieur IA en alternance chez Amadeus",
   },
   availability: {
     en: "Available for a permanent position (CDI) from September 2027",
